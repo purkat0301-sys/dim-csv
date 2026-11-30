@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": ["dim-csv", "examples/ship.csv"],
+      "expect_exit": 1,
+      "cols": 140,
+      "title": "dim-csv examples/ship.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["dim-csv", "examples/ship-clean.csv"],
+      "expect_exit": 0,
+      "cols": 100,
+      "title": "dim-csv examples/ship-clean.csv"
+    }
+  ]
+}
